@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Nahom's Personal Dashboard</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <main class="dashboard">
+
+        <header>
+            <p class="label">PERSONAL DASHBOARD</p>
+
+            <h1>Hello I'm Nahom and this is my personal page</h1>
+
+            <p class="intro">
+                Update the information below to personalize your profile.
+            </p>
+        </header>
+
+
+        <!-- Profile -->
+        <section class="profile" aria-labelledby="profile-heading">
+
+            <div class="profile-top">
+
+                <div class="avatar" id="avatar">N</div>
+
+                <div>
+                    <p class="small-title">MY PROFILE</p>
+
+                    <h2 id="profile-heading">
+                        Profile Information
+                    </h2>
+                </div>
+
+            </div>
+
+
+            <div class="profile-details">
+
+                <div class="detail">
+                    <span>Name</span>
+
+                    <strong id="display-name">
+                        Nahom Ghiorghis
+                    </strong>
+                </div>
+
+
+                <div class="detail">
+                    <span>Email</span>
+
+                    <strong id="display-email">
+                        ghiorghisnt2@vcu.edu
+                    </strong>
+                </div>
+
+
+                <div class="detail color-detail">
+                    <span>Favorite Color</span>
+
+                    <strong id="display-color">
+                        Navy Blue
+                    </strong>
+
+                    <span
+                        id="color-preview"
+                        class="color-preview"
+                        aria-label="Navy blue color preview">
+                    </span>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- Edit profile -->
+        <section class="editor" aria-labelledby="editor-heading">
+
+            <h2 id="editor-heading">
+                Edit Your Profile
+            </h2>
+
+            <p>
+                Enter new information and select Update Profile.
+            </p>
+
+
+            <form id="profile-form" novalidate>
+
+                <label for="name">
+                    Name
+                </label>
+
+                <input
+                    id="name"
+                    type="text"
+                    placeholder="Enter your name"
+                    required>
+
+
+                <label for="email">
+                    Email
+                </label>
+
+                <input
+                    id="email"
+                    type="email"
+                    placeholder="Enter your email"
+                    required>
+
+
+                <label for="favorite-color">
+                    Favorite Color
+                </label>
+
+                <input
+                    id="favorite-color"
+                    type="text"
+                    placeholder="Example: Navy Blue"
+                    required>
+
+
+                <button type="submit">
+                    Update Profile
+                </button>
+
+            </form>
+
+
+            <p id="message" class="message" role="status"></p>
+
+        </section>
+
+        <!-- To-do list -->
+        <section class="editor tasks" aria-labelledby="tasks-heading">
+            <h2 id="tasks-heading">My To-Do List</h2>
+            <p>Keep track of things you need to do.</p>
+            <form id="task-form">
+                <label for="task">New Task</label>
+                <input id="task" type="text" placeholder="Example: Finish homework">
+                <button type="submit">Add Task</button>
+            </form>
+            <p id="task-message" class="message" role="status"></p>
+            <label for="filter">Show Tasks</label>
+            <select id="filter">
+                <option value="all">All Tasks</option>
+                <option value="pending">Pending</option>
+                <option value="completed">Completed</option>
+            </select>
+            <button id="sort" type="button">Sort A-Z</button>
+            <p id="count" role="status"></p>
+            <ul id="task-list"></ul>
+            <button id="save" type="button">Save Tasks</button>
+            <button id="load" type="button">Load Saved Tasks</button>
+        </section>
+        <!-- API users -->
+        <section class="editor tasks">
+            <h2 id="api-title">Users from API</h2>
+            <p>View sample users and their email addresses.</p>
+            <button id="load-users" type="button">View All Users</button>
+            <p id="api-message" class="message" role="status"></p>
+            <div id="users"></div>
+            <button id="save-user" type="button">Save Sample Profile to API</button>
+            <p id="save-message" class="message" role="status"></p>
+        </section>
+    </main>
+
+
+    <script src="dashboard_project.js"></script>
+    <script src="api.js"></script>
+
+</body>
+</html>
