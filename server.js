@@ -28,8 +28,8 @@ app.post('/api/items', function (req, res) {
     res.status(201).json(item);
 });
 
-app.get('/api/title', function (req, res) {
-    res.json({title: process.env.DASHBOARD_TITLE || 'Users from API'});
+app.get('/api/message', function (req, res) {
+    res.json({message: process.env.GREETING || 'Hello!'});
 });
 
 app.listen(port, function () {
