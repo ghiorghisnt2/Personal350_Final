@@ -13,4 +13,4 @@ Install Node.js, open the project folder in a terminal, run `npm install` and `n
 5. In Environment, add DASHBOARD_TITLE with the value My Online Users. Save and redeploy. Check that the API section heading changes.
 
 ## Proof
-Live URL: https://personal350-final.onrender.com/?utm_source=chatgpt.com
+Live URL: https://personal350-final.onrender.com/?
